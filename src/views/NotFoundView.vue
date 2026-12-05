@@ -1,0 +1,1 @@
+<template><section class="section main__section empty-state"><h2 class="section__title">Страница не найдена (404)</h2><p>Запрошенный адрес не существует.</p><RouterLink class="button button_primary" to="/">На главную</RouterLink></section></template>
